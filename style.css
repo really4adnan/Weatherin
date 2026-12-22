@@ -17,6 +17,7 @@ body {
     display: flex;
     align-items: center;
     justify-content: center;
+    font-weight: 600;
 }
 
 body::before {
@@ -29,6 +30,9 @@ body::before {
 }
 
 /* UTILITIES */
+.regular-txt {
+    font-weight: 400;
+}
 /* END UTILITIES */
 
 .main-container {
@@ -84,7 +88,9 @@ body::before {
 
 /* SECTION: WEATHER INFO */
 .weather-info {
-    border:solid;
+   display: flex;
+   flex-direction: column;
+   gap: 25px;
 }
 
 .location-date-container {
@@ -97,5 +103,35 @@ body::before {
     display:flex;
     align-items: center;
     gap: 6px;
+}
+
+.weather-summary-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.weather-summary-img {
+    width:120px;
+    height:120px;
+}
+
+.weather-summary-info {
+    text-align: end;
+}
+
+.weather-conditions-container {
+    display:flex;
+    justify-content: space-between;
+}
+
+.condition-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.condition-item span {
+    font-size: 30px;
 }
 /* END SECTION: WEATHER INFO */
